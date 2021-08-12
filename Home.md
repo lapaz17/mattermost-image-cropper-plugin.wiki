@@ -14,5 +14,5 @@ This is related to react-easy-crop, it selects biggest area after given aspect r
 
 **Will you implement this to Slack, Microsoft Teams etc?**
 
-Unfortunately they don't provide an API like RegisterRootComponent provided by Mattermost.
+No, unfortunately they don't provide an API like RegisterRootComponent provided by Mattermost.
 
