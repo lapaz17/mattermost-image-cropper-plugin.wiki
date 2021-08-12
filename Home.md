@@ -2,7 +2,7 @@ Welcome to the mattermost-image-cropper-plugin wiki!
 
 **Why is the extension available only in English?**
 
-    I looked for other plugins and some of them do the same. Also I wanted to implement this plugin to Slack, and Microsoft Teams ASAP, so I did not waste my time with this.
+    If you want to contribute, please open a PR.
 
 **Why can't I change dimensions of selection region?**
 
