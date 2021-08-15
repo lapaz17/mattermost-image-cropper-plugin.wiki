@@ -12,7 +12,7 @@ Since mattermost uses electron in desktop version, I used react-easy-crop. React
 
 This is related to react-easy-crop, it selects biggest area after given aspect ratio.
 
-**Will you implement this to Slack, Microsoft Teams etc?**
+**Will you implement this to [Slack](https://github.com/slackapi/node-slack-sdk/issues/1304), [Microsoft Teams](https://techcommunity.microsoft.com/t5/teams-developer/hooking-event-adding-event-listener/m-p/2634102#M3642) etc?**
 
 No, unfortunately they don't provide an API like RegisterRootComponent provided by Mattermost.
 
